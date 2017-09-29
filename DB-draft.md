@@ -1,6 +1,3 @@
-Backup
-
-
 # Update (0.0.4)
 Following is the **Specification**, as in those of RFC or Web Standards. This implies that this document may not carry every detail of plan in the actual implementation. 
 
